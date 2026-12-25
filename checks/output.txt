@@ -1,0 +1,33 @@
+certified products 1149 different primes 1099
+382 small non-square K compared with direct enumeration
+through 7 7 {'classes': 44, 'points': 19, 'Frobenius': 7, 'small': 12} 0
+through 8 15 {'classes': 104, 'points': 31, 'Frobenius': 11, 'small': 20} 0
+through 9 24 {'classes': 192, 'points': 42, 'Frobenius': 14, 'small': 28} 0
+through 10 34 {'classes': 266, 'points': 55, 'Frobenius': 17, 'small': 38} 0
+through 11 45 {'classes': 344, 'points': 66, 'Frobenius': 20, 'small': 46} 0
+through 12 57 {'classes': 802, 'points': 77, 'Frobenius': 24, 'small': 53} 0
+through 13 70 {'classes': 1016, 'points': 90, 'Frobenius': 29, 'small': 61} 0
+through 14 84 {'classes': 1824, 'points': 103, 'Frobenius': 33, 'small': 70} 0
+through 15 99 {'classes': 2036, 'points': 115, 'Frobenius': 35, 'small': 80} 0
+through 16 115 {'classes': 2648, 'points': 131, 'Frobenius': 43, 'small': 88} 0
+through 17 132 {'classes': 3494, 'points': 145, 'Frobenius': 45, 'small': 100} 0
+through 18 150 {'classes': 3922, 'points': 161, 'Frobenius': 50, 'small': 111} 0
+through 19 169 {'classes': 4352, 'points': 177, 'Frobenius': 56, 'small': 121} 0
+through 20 189 {'classes': 8170, 'points': 191, 'Frobenius': 59, 'small': 132} 0
+through 21 210 {'classes': 8506, 'points': 205, 'Frobenius': 64, 'small': 141} 0
+through 22 232 {'classes': 10176, 'points': 219, 'Frobenius': 67, 'small': 152} 0
+through 23 255 {'classes': 11584, 'points': 233, 'Frobenius': 71, 'small': 162} 0
+through 24 279 {'classes': 13144, 'points': 246, 'Frobenius': 75, 'small': 171} 0
+through 25 304 {'classes': 13778, 'points': 258, 'Frobenius': 82, 'small': 176} 0
+through 26 330 {'classes': 19588, 'points': 270, 'Frobenius': 85, 'small': 185} 0
+through 27 357 {'classes': 21384, 'points': 282, 'Frobenius': 92, 'small': 190} 0
+through 28 385 {'classes': 23374, 'points': 294, 'Frobenius': 96, 'small': 198} 0
+through 29 414 {'classes': 25296, 'points': 306, 'Frobenius': 98, 'small': 208} 0
+through 30 444 {'classes': 28516, 'points': 318, 'Frobenius': 101, 'small': 217} 0
+through 31 475 {'classes': 29718, 'points': 332, 'Frobenius': 108, 'small': 224} 0
+unresolved []
+independent arithmetic verification {'unit': 108, 'small': 224}
+root classes 29718 independent unit orbit comparisons 115 points 316
+Jacobi and squarefree count checks 23856
+all residue test pairs 12300
+relaxed point 1121 120 88 300 outside K < 4^r
