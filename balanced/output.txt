@@ -1,0 +1,8 @@
+1513 no rational in required interval
+1514 no rational in required interval
+1515 no rational in required interval
+r 3134 available prime pairs 5228 multipliers 1513 1515
+1513 norm
+1514 norm
+1515 norm
+no candidate in this restricted family
